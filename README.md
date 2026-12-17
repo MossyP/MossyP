@@ -16,5 +16,5 @@
 ### Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,rust,php" alt="Python, JavaScript, TypeScript, HTML, CSS, Rust, PHP">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,rust,php,golang" alt="Python, JavaScript, TypeScript, HTML, CSS, Rust, PHP, Go">
 </p>
